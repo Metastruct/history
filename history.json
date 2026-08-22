@@ -505,5 +505,11 @@
     "description": "Developed by Earu, an ever growing magic addon takes its first steps on Meta Construct.",
     "url": "https://github.com/Metastruct/Arcana",
     "imageUrl": "https://i.imgur.com/sSKn8Zq.png"
+  },
+  {
+    "id": "2026-08-22-test2",
+    "date": "2026-08-22",
+    "name": "test2",
+    "description": "aaaaaa"
   }
 ]
