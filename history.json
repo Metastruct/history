@@ -5,7 +5,7 @@
     "name": "Garry's Mod on Steam",
     "description": "Valve finally convinced Garry to put his mod into Steam. Although GMod 9 will continue to live on for another decade the defacto GMod is now 10.",
     "url": "https://store.steampowered.com/app/4000",
-    "imageUrl": "https://images.amcnetworks.com/ifc.com/wp-content/uploads/2010/11/11012010_Garrys_Mod_Main_Screen.jpg"
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Metastruct/history@515982d41340aa348e20cbf06d291316d4f1b45d/images/168d78cd4eac.jpg"
   },
   {
     "id": "2008-01-01-the-beginning-of-the-journey",
@@ -18,21 +18,21 @@
     "date": "2008-01-02",
     "name": "The big bang",
     "description": "A mysterious benefactor donates a shell account to host a GMod server. Suddenly, there was a potential for a persisting GMod server. This act of kindness has had long standing positive consequences ever since. Earliest records point to this year as the so called beginning.",
-    "imageUrl": "https://i.dailymail.co.uk/i/pix/2008/09/01/article-1051070-01AFBD460000044D-887_468x327.jpg"
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Metastruct/history@515982d41340aa348e20cbf06d291316d4f1b45d/images/b5ce495c157e.jpg"
   },
   {
     "id": "2009-01-01-capsadmin",
     "date": "2009-01-01",
     "name": "CapsAdmin",
     "description": "Hosting his own server with already crazy lua, CapsAdmin joined the ride and brought with him some of his addons developed with other GMod old-timers. Lots of coding happened from this point onwards.",
-    "imageUrl": "https://i.imgur.com/9WOI3OE.jpg"
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Metastruct/history@515982d41340aa348e20cbf06d291316d4f1b45d/images/a87c63bb07bc.jpg"
   },
   {
     "id": "2009-01-02-meta-construct-the-beginning",
     "date": "2009-01-02",
     "name": "Meta Construct - the beginning",
     "description": "Until now the server had gone by various names until the server started to be referred to as Meta Construct, referring to the fact that the server was not only about building props, but building the tools for building. gm_construct_flatgrass_v5 became the home map for a very long time.",
-    "imageUrl": "https://cdn.akamai.steamstatic.com/steamcommunity/public/images/avatars/02/0213782148b3b3d0f675a2234e9af4e19481e81b_full.jpg"
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Metastruct/history@515982d41340aa348e20cbf06d291316d4f1b45d/images/08e15683d972.jpg"
   },
   {
     "id": "2009-01-03-zmod",
@@ -131,7 +131,7 @@
     "date": "2012-06-20",
     "name": "The second Garry visit",
     "description": "The real Garry joined a second time. His only words were: <Garry> You guys are crazy WTF",
-    "imageUrl": "https://www.rockpapershotgun.com/images/12/aug/garry1.jpg"
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Metastruct/history@515982d41340aa348e20cbf06d291316d4f1b45d/images/e4460d5b07c2.jpg"
   },
   {
     "id": "2012-10-23-garry-s-mod-13",
@@ -324,7 +324,7 @@
     "name": "Outfitter, the PAC contender is made",
     "description": "Since workshop had thousands of playermodels, it made sense to have them usable. Although lightweight compared to PAC, the model loading causes serious strain on systems.",
     "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=882463775",
-    "imageUrl": "https://steamuserimages-a.akamaihd.net/ugc/92726830874764340/FE640A2CDD9458A6715F4ADAEB484CCAA7A183F2/"
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Metastruct/history@515982d41340aa348e20cbf06d291316d4f1b45d/images/a550729b2b76.jpg"
   },
   {
     "id": "2016-02-06-deal-or-no-deal",
@@ -338,7 +338,7 @@
     "name": "Metastruct Discord Server",
     "description": "",
     "url": "/discord",
-    "imageUrl": "https://i.imgur.com/Cmn0Qjk.png"
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Metastruct/history@515982d41340aa348e20cbf06d291316d4f1b45d/images/93db369f7148.png"
   },
   {
     "id": "2017-01-01-new-developers-join",
@@ -370,7 +370,7 @@
     "date": "2018-06-26",
     "name": "\"Pixels\", an in-game artboard!",
     "description": "Wicopee creates an artboard where players add pixels one-by-one to an in-game board!",
-    "imageUrl": "https://i.imgur.com/YXVMKy0.jpg"
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Metastruct/history@515982d41340aa348e20cbf06d291316d4f1b45d/images/a351afb1ab59.png"
   },
   {
     "id": "2018-08-31-gitlab-migration",
@@ -402,7 +402,7 @@
     "date": "2019-01-25",
     "name": "Mining 2.0",
     "description": "Twist revamps Mining with better rocks, ore drops, and a pickaxe upgrading system!",
-    "imageUrl": "https://steamuserimages-a.akamaihd.net/ugc/1822277515705139763/2A63B32C9581CCA9AEBF013CC9531ABE11662B9C/"
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Metastruct/history@515982d41340aa348e20cbf06d291316d4f1b45d/images/1cfa8312a47b.jpg"
   },
   {
     "id": "2019-12-30-2019-departures",
@@ -429,14 +429,14 @@
     "name": "COVID-19",
     "description": "Starting in December 2019 and escalating rapidly in 2020, the giant global pandemic strikes Earth. Worldwide lockdowns means more people stay inside and play video games.",
     "url": "https://en.wikipedia.org/wiki/COVID-19",
-    "imageUrl": "https://i.imgur.com/M3mXDt4.jpg"
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Metastruct/history@515982d41340aa348e20cbf06d291316d4f1b45d/images/be1ab5b602df.png"
   },
   {
     "id": "2021-01-01-covid-19-episode-2",
     "date": "2021-01-01",
     "name": "COVID-19: Episode 2",
     "description": "A very calm year for the Meta Construct servers as the world decides to mess itself up for the second year in a row.",
-    "imageUrl": "https://i.imgur.com/Ua0FESe.jpg"
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Metastruct/history@515982d41340aa348e20cbf06d291316d4f1b45d/images/80b9cf6b0726.png"
   },
   {
     "id": "2021-01-27-map-developer-joins",
@@ -462,7 +462,7 @@
     "date": "2022-03-27",
     "name": "The \"Haaugh\" Incident",
     "description": "The infamous five hour long event of localised chaos. Many people piled into the Meta Discord voice channel and sides were in orbit - mass hysteria ensued over the sights of a baby bird going haaugh, complete with chatsounds. You had to be there.",
-    "imageUrl": "https://i.imgur.com/SpiuhjU.jpg"
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Metastruct/history@515982d41340aa348e20cbf06d291316d4f1b45d/images/23c067cad63c.png"
   },
   {
     "id": "2022-08-25-extra-mining-2-0-content-is-made",
@@ -476,7 +476,7 @@
     "name": "Functional apartments",
     "description": "Functionality is added to the map's apartments area by Jule, allowing players to rent semi-private rooms to invite their friends to. They experience an initial surge in usage, leading to some chaotic and even concerning moments.",
     "url": "https://github.com/Metastruct/ms_apartments",
-    "imageUrl": "https://i.imgur.com/xZ25vIa.png"
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Metastruct/history@515982d41340aa348e20cbf06d291316d4f1b45d/images/a935318e1206.png"
   },
   {
     "id": "2023-01-14-weekly-vr-sessions-start",
@@ -484,7 +484,7 @@
     "name": "Weekly VR sessions start",
     "description": "A group of community members, old and new, begin to get together for weekly VRChat sessions to hang out, explore worlds and play game worlds.\nWe have a VR thread in our Discord server where the group regularly chats. We also have a public VRChat group (click to view).",
     "url": "https://vrc.group/META.9974",
-    "imageUrl": "https://i.imgur.com/5TTfyJQ.png"
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Metastruct/history@515982d41340aa348e20cbf06d291316d4f1b45d/images/1a9164d92f1e.png"
   },
   {
     "id": "2023-09-24-ttt-sessions-begin",
@@ -504,6 +504,6 @@
     "name": "Arcana",
     "description": "Developed by Earu, an ever growing magic addon takes its first steps on Meta Construct.",
     "url": "https://github.com/Metastruct/Arcana",
-    "imageUrl": "https://i.imgur.com/sSKn8Zq.png"
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Metastruct/history@515982d41340aa348e20cbf06d291316d4f1b45d/images/3045fc05e539.png"
   }
 ]
