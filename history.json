@@ -505,5 +505,12 @@
     "description": "Developed by Earu, an ever growing magic addon takes its first steps on Meta Construct.",
     "url": "https://github.com/Metastruct/Arcana",
     "imageUrl": "https://cdn.jsdelivr.net/gh/Metastruct/history@515982d41340aa348e20cbf06d291316d4f1b45d/images/3045fc05e539.png"
+  },
+  {
+    "id": "2026-08-28-the-soup-never-dies",
+    "date": "2026-08-28",
+    "name": "The soup never dies!",
+    "description": "Frankly we aren't sure how it started or why it mysteriously kept going... But the fact is, the soup lingers (and its starting to smell real bad)!",
+    "imageUrl": "https://cdn.jsdelivr.net/gh/Metastruct/history@971b66f8641e1f695868c488327dd5bbd7a7effd/images/3da04b1d6ce5.png"
   }
 ]
