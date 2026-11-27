@@ -512,5 +512,11 @@
     "name": "The soup never dies!",
     "description": "Frankly we aren't sure how it started or why it mysteriously kept going... But the fact is, the soup lingers (and its starting to smell real bad)!",
     "imageUrl": "https://cdn.jsdelivr.net/gh/Metastruct/history@971b66f8641e1f695868c488327dd5bbd7a7effd/images/3da04b1d6ce5.png"
+  },
+  {
+    "id": "2026-11-27-2026-new-entries",
+    "date": "2026-11-27",
+    "name": "2026 New Entries",
+    "description": "RakTheGoose and Mr. Phoenix join the development team."
   }
 ]
